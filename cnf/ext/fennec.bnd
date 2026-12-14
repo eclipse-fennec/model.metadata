@@ -16,14 +16,14 @@
 # model.metadata is the BASE of the aspect/profile framework: it depends only on EMF +
 # emf.osgi (via fennecEMF). It must NOT enable fennecCodec/fennecM2X/fennecJPA — those repos
 # depend on model.metadata (enabling them here would be a dependency cycle), and fennecCodec
-# has no backing artifact in central.mvn anyway. fennecEMFModels is not needed here.
+# has no backing artifact in central.mvn anyway. fennecEMFCommonModels is not needed here.
 -library: \
 	fennec,\
 	fennecTest,\
 	fennecJacoco,\
 	fennecEMF
 
-base-version: 1.0.0
+base-version: 0.1.0
 javac.source: 21
 javac.target: 21
 -require-bnd: "(version>=7.1.0)"
